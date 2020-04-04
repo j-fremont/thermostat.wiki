@@ -1,3 +1,5 @@
+> Dès thermostat-ws, l'Arduino n'est pas vu sur le réseau (test avec le sketch WebServer) : Ethernet shield défaillante ? Problème de DHCP ? Problème carte SD ? Passage à l'ESP8266.
+
 ### thermostat-temp
 
 Permet de tester le fonctionnement du DHT11 avec le relais, à partir d'une température de consigne fixe.
@@ -9,8 +11,6 @@ Ajout d'un pas de 0.5°C pour éviter que le relais ne swappe trop lorsque la te
 ### thermostat-ws
 
 Ajoute la partie serveur web.
-
-> L'Arduino n'est pas vu sur le réseau (test avec le sketch WebServer) : Ethernet shield défaillante ? Problème de DHCP ?
 
 ### thermostat
 
