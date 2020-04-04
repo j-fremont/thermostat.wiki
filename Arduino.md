@@ -13,6 +13,10 @@ Ajout d'un pas de 0.5°C pour éviter que le relais ne swappe trop lorsque la te
 
 Ajoute la partie serveur web.
 
+> Plusieurs bibliothèque trouvées pour "Ethernet.h"
+> Utilisé : /home/pi/.arduino15/packages/esp8266/hardware/esp8266/2.6.3/libraries/Ethernet
+> Non utilisé : /home/pi/arduino-1.8.12/libraries/Ethernet
+
 ### thermostat
 
 Version complète avec NTP pour être synchro vis à vis des plages de chauffage.
