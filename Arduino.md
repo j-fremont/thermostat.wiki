@@ -4,7 +4,7 @@
 
 Permet de tester le fonctionnement du DHT11 avec le relais, à partir d'une température de consigne fixe.
 
-Installer la librairie DHT. Dans l'IDE Arduino, Croquis/Inclure une bibliothèque/Gérer les bibliothèques, filtrer la recherche avec "DHT" et choisir "DHT sensor library". Installer également les dépendances.
+Installer la librairie "DHT sensor library". Dans l'IDE Arduino, Croquis/Inclure une bibliothèque/Gérer les bibliothèques, filtrer la recherche avec "DHT" et choisir "DHT sensor library". Installer également les dépendances.
 
 Ajout d'un pas de 0.5°C pour éviter que le relais ne swappe trop lorsque la température mesurée est proche de la valeur de consigne.
 
@@ -16,4 +16,5 @@ Ajoute la partie serveur web.
 
 Version complète avec NTP pour être synchro vis à vis des plages de chauffage.
 
+Installer la librairie "NTPClient". Dans l'IDE Arduino, Croquis/Inclure une bibliothèque/Gérer les bibliothèques, filtrer la recherche avec "NTP" et choisir "NTPClient".
 
