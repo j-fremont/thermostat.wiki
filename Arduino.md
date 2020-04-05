@@ -1,6 +1,8 @@
 > Dès thermostat-ws, l'Arduino n'est pas vu sur le réseau (test avec libraries/Ethernet/examples/WebServer) : Ethernet shield défaillante ? Problème de DHCP ? Problème carte SD ?
 > Dès qu'on plug l'Ethernet shield, même thermostat-temp renvoie nan. Pourtant, tous les voyants OK sur la shield. Passage à l'ESP8266 ?
 
+
+
 ### thermostat-temp
 
 Permet de tester le fonctionnement du DHT11 avec le relais, à partir d'une température de consigne fixe.
@@ -9,9 +11,13 @@ Installer la librairie "DHT sensor library". Dans l'IDE Arduino, Croquis/Inclure
 
 Ajout d'un pas de 0.5°C pour éviter que le relais ne swappe trop lorsque la température mesurée est proche de la valeur de consigne.
 
+![pictures/DSCN7085.JPG](https://github.com/j-fremont/thermostat/blob/master/pictures/DSCN7085.JPG)
+
 ### thermostat-ws
 
 Ajoute la partie serveur web.
+
+![pictures/DSCN70856.JPG](https://github.com/j-fremont/thermostat/blob/master/pictures/DSCN7086.JPG)
 
 ### thermostat
 
