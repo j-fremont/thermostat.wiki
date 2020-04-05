@@ -1,5 +1,7 @@
 > Dès thermostat-ws, l'Arduino n'est pas vu sur le réseau (test avec libraries/Ethernet/examples/WebServer) : Ethernet shield défaillante ? Problème de DHCP ? Problème carte SD ?
+
 > Dès qu'on plug l'Ethernet shield, même thermostat-temp renvoie nan. Pourtant, tous les voyants OK sur la shield.
+
 > Test avec MQTT ? Passage à l'ESP8266 ?
 
 ### thermostat-temp
