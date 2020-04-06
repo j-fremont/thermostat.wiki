@@ -20,12 +20,15 @@ Ajoute la partie serveur web.
 
 ### mqtt-sub-test
 
+Test du broker MQTT en souscription.
+
+> Non testé, l'Arduino n'est pas vu sur le réseau
 
 ### arduino-json-test
 
 Test de la librairie ArduinoJson.
 
-
+Installer la librairie "ArduinoJson". Dans l'IDE Arduino, Croquis/Inclure une bibliothèque/Gérer les bibliothèques, filtrer la recherche avec "ArduinoJson" et choisir "ArduinoJson".
 
 ### thermostat
 
