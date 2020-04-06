@@ -2,9 +2,7 @@
 
 > Dès qu'on plug l'Ethernet shield, même thermostat-temp renvoie nan. Pourtant, tous les voyants OK sur la shield.
 
-> Test avec MQTT ?
-
-> Passage à l'ESP8266.
+> Passage à l'ESP8266 avec MQTT pour l'envoie des consignes.
 
 ### thermostat-temp
 
