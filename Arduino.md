@@ -2,8 +2,6 @@
 
 > Dès qu'on plug l'Ethernet shield, même thermostat-temp renvoie nan. Pourtant, tous les voyants OK sur la shield.
 
-> Passage à l'ESP8266 avec MQTT pour l'envoie des consignes.
-
 ### thermostat-temp
 
 Permet de tester le fonctionnement du DHT11 avec le relais, à partir d'une température de consigne fixe.
@@ -20,9 +18,20 @@ Ajoute la partie serveur web.
 
 ![pictures/DSCN70856.JPG](https://github.com/j-fremont/thermostat/blob/master/pictures/DSCN7086.JPG)
 
+### mqtt-sub-test
+
+
+### arduino-json-test
+
+Test de la librairie ArduinoJson.
+
+
+
 ### thermostat
 
 Version complète avec NTP pour être synchro vis à vis des plages de chauffage.
+
+> Non réalisée. Passage à l'ESP8266 avec MQTT pour l'envoie des consignes.
 
 Installer la librairie "NTPClient". Dans l'IDE Arduino, Croquis/Inclure une bibliothèque/Gérer les bibliothèques, filtrer la recherche avec "NTP" et choisir "NTPClient".
 
