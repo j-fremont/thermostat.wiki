@@ -11,5 +11,7 @@ Pour démarrer le serveur Mosquitto automatiquement.
 
 Publier un state de test sur le topic thermostat du broker MQTT.
 ```
+[pi@raspberry]$ mosquitto_pub -t thermostat -m "{mode:'off', forced:30, normal:20, ranges:[]}"
 [pi@raspberry]$ mosquitto_pub -t thermostat -m "{mode:'forced', forced:30, normal:20, ranges:[]}"
+[pi@raspberry]$ mosquitto_pub -t thermostat -m "{mode:'auto', forced:30, normal:20, ranges:[{value:30, start:'18:00', end:'20:00', days:[true, true, true, true, true, false, false]}]}"
 ```
