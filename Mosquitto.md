@@ -6,6 +6,7 @@ Installer Mosquitto.
 
 Pour démarrer le serveur Mosquitto automatiquement.
 ```
+[pi@raspberry]$ service --status-all
 [pi@raspberry]$ sudo systemctl enable mosquitto.service
 ```
 
