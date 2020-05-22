@@ -13,4 +13,5 @@ Sketch complet :
 + mesure de température,
 + connexion serveur NTP,
 + réception des plages de chauffage,
-+ activation du relais.
++ activation du relais,
++ mode deep-sleep.
