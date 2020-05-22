@@ -11,6 +11,7 @@ Voir https://github.com/j-fremont/weather-station/wiki/ESP8266.
 
 Sketch complet :
 + mesure de température,
++ envoi sur un serveur MQTT,
 + connexion serveur NTP,
 + réception des plages de chauffage,
 + activation du relais,
