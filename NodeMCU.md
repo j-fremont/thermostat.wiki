@@ -7,12 +7,23 @@ Voir https://github.com/j-fremont/weather-station/wiki/ESP8266.
 
 ![pictures/NodeMCU.png](https://github.com/j-fremont/thermostat/blob/master/pictures/NodeMCU.png)
 
-### thermostat
+### thermostat-ws
+
+NodeMCU en mode server HTTP. Fonctionne mais non utilisé (utilisation du mode socket, plus simple).
+
+### thermostat-mqtt
+
+NodeMCU en subscriber MQTT. Fonctionne mais non utilisé (utilisation du mode socket, plus simple).
+
+### thermostat-socket
+
+Solution retenue.
 
 Sketch complet :
-+ mesure de température,
-+ envoi sur un serveur MQTT,
++ mesure de température et d'humidité,
++ envoi des mesures sur un broker MQTT,
 + connexion serveur NTP,
-+ réception des plages de chauffage,
-+ activation du relais,
-+ mode deep-sleep.
++ réception des plages de chauffage depuis thermostat-app via socket,
++ activation du relais si nécessaire.
+
+Pas de mode deep-sleep.
