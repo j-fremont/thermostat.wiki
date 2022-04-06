@@ -27,3 +27,6 @@ Sketch complet :
 + activation du relais si nécessaire.
 
 Pas de mode deep-sleep.
+
+> :warning: **If you are using mobile browser**: Be very careful here!
+
