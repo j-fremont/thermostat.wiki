@@ -28,5 +28,5 @@ Sketch complet :
 
 Pas de mode deep-sleep.
 
-> :warning: **If you are using mobile browser**: Be very careful here!
+> :warning: Pour flasher le script sur le NodeMCU depuis l'IDE Arduino, prendre un cable qui transfert des données (exemple, cable des chargeur Wiko).
 
